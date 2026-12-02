@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/aos.css">
+    <link rel="stylesheet" href="/css/normalize.css">
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+    <title></title>
+</head>
+<body id="tsparticles">
+    <header class="header" >
+        <div class="container header__inner">
+                <a href="/index.html" style="
+                    column-gap: 20px; font-size: 24px; display: flex; align-items: center;"><img src="/img/logo.png" alt="" class="logo"><p>Гимназия №40</p></a>
+            <nav style="width: 40%; height: 100%;">
+                <ul class="list">
+                    <li class="list_li">
+                        <a href="/about-us.html" class="items" title="о проекте">
+                            О нас
+                        </a>
+                    </li>
+                    <li class="list_li">
+                        <a href="/states.html" class="items" title="интересные исторические статьи"> 
+                            Статьи
+                        </a>
+                    </li>
+                    <li class="list_li" style="margin-left: 10px;margin-right: 5px;">
+                        <a href="/presentation.html" class="items" title="презентации по темам"> 
+                            Презентации
+                        </a>
+                    </li>
+                    <li class="list_li">
+                        <a href="/games.html" class="items" title="игры по темам"> 
+                            Игры
+                        </a>
+                    </li>
+                    <li class="list_li">
+                        <a href="/index.html" class="items" title="интересные исторические статьи"> 
+                            Главная
+                        </a>
+                    </li>
+                </ul>
+                </nav>
+        </div>
+    </header>
+
+    <section class="articles-hero">
+        <h1>Закрепляем материал</h1>
+        <p>Находим ошибки и подкрепляем знания.</p>
+    </section>
+
+    <div class="filter">
+        <div class="searchbox">
+            <input type="text" placeholder="Поиск по тестам..." id="searchInput">
+        </div>
+        <div class="categoryfilters">
+            <button class="filter-btn active" data-filter="all">Все</button>
+            <button class="filter-btn" data-filter="vkl">ВКЛ</button>
+            <button class="filter-btn" data-filter="ww2">ВОВ</button>
+            <button class="filter-btn" data-filter="plc">Речь Посполитая</button>
+            <button class="filter-btn" data-filter="culture">Культура</button>
+        </div>
+    </div>
+    <main class="articles-grid">
+
+        <article class="article-card" data-category="vkl">
+            <div class="card-image">
+                <span class="card-category" style="color: white;">ВКЛ</span>
+                <div style="width:100%; height:100%; background:linear-gradient(45deg, #2c3e50, #34495e);">
+                    <img src="/img/orsha.jpe" alt="">
+                </div>
+            </div>
+            <div class="card-content">
+                <div class="card-date">15 Мая, 2024</div>
+                <h4>Битва под Оршей: Мифы и Реальность</h4>
+                <p>Анализ одного из самых значимых сражений XVI века, изменившего геополитическую карту Восточной Европы.</p>
+                <a href="/states/orsha.html" class="read-more">Пройти тест <span>→</span></a>
+            </div>
+        </article>
+
+
+        <article class="article-card" data-category="ww2">
+            <div class="card-image">
+                <span class="card-category">ВОВ</span>
+                <div style="width:100%; height:100%; background:linear-gradient(45deg, #581845, #900C3F);">
+                    <img src="/img/hatin.jpe" alt="">
+                </div>
+            </div>
+            <div class="card-content">
+                <div class="card-date">10 Мая, 2024</div>
+                <h4>Беларусь в огне: Трагедия Хатыни</h4>
+                <p>Глубокий исторический очерк о событиях Великой Отечественной войны и политике памяти.</p>
+                <a href="/states/hatin.html" class="read-more">Пройти тест <span>→</span></a>
+            </div>
+        </article>
+
+
+        <article class="article-card" data-category="culture">
+            <div class="card-image">
+                <span class="card-category">Культура</span>
+                <div style="width:100%; height:100%; background:linear-gradient(45deg, #16a085, #1abc9c);">
+                    <img src="/img/slypoyas.jpe" alt="">
+                </div>
+            </div>
+            <div class="card-content">
+                <div class="card-date">5 Мая, 2024</div>
+                <h4>Слуцкие пояса: Символ эпохи</h4>
+                <p>История уникального ремесленного искусства, ставшего брендом шляхетской культуры Беларуси.</p>
+                <a href="#" class="read-more">Пройти тест <span>→</span></a>
+            </div>
+        </article>
+
+        <article class="article-card" data-category="ww2">
+            <div class="card-image">
+                <span class="card-category">ВОВ</span>
+                <div style="width:100%; height:100%; background:linear-gradient(45deg, #8e44ad, #9b59b6);">
+                    <img src="/img/littlehero.jpeg" alt="">
+                </div> 
+                
+            </div>
+            <div class="card-content">
+                <div class="card-date">1 Мая, 2024</div>
+                <h4>Дети герои</h4>
+                <p>Маленькие герои большой войны</p>
+                <a href="#" class="read-more">Пройти тест <span>→</span></a>
+            </div>
+        </article>
+
+    </main>
+    <footer>
+        <div class="footer__inner">
+            <div class="housevop">
+                <a href="http://gymn40.minsk.edu.by/"><img src="/img/logo.png" alt="" class="footer__logo"></a>
+            </div>
+            <div class="about">
+                <ul class="aboutthis">
+                    <li>
+                        <a href="http://gymn40.minsk.edu.by/" class="infoabout">
+                            © 2026 Гимназия №40 имени Янки Лучины г.Минска
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            <div>
+                <ul class="infot">
+                    <li>
+                        <a href="https://maps.app.goo.gl/X81MgKz4cNwzxVJb8">
+                            Адрес: Янки Лучины 40
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            Телефон: 8 (029) 253-75-26
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            Отдел поддержки: 08:30 - 17:00
+                        </a>
+                    </li>
+                    <li class="infokrot">
+                        <a href="#">
+                            E-mail: <span>gymn40@minskedu.gov.by</span>
+                        </a>
+                    </li>
+                    <li class="socmedia">
+                        <ul class="media">
+                            <li>
+                                <a href="https://www.youtube.com/channel/UCv-iwViYnxTTBaFZVpQ5pJQ">
+                                <img src="/img/youtube.svg" alt="" class="youtube">
+                                </a>
+                                
+                            </li>
+                            <li><a href="http://gymn40.minsk.edu.by/">
+                                <img src="/img/vk.svg" alt="" class="vk">
+                                </a>
+                                
+                            </li>
+                            <li>
+                                <a href="http://gymn40.minsk.edu.by/">
+                                <img src="/img/facebook.svg" alt="" class="facebook">
+                                </a>
+                                
+                            </li>
+                            <li>
+                                <a href="https://www.instagram.com/mygymnasium40/">
+                                <img src="/img/instagram.svg" alt="" class="facebook">
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+    <script src="/script/aos.js"></script>
+    <script src="/script/script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles@2/tsparticles.bundle.min.js"></script>
+    <script>AOS.init();</script>
+    <script>
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const articles = document.querySelectorAll('.article-card');
+
+        filterButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                filterButtons.forEach(btn => btn.classList.remove('active'));
+                button.classList.add('active');
+
+                const filter = button.getAttribute('data-filter');
+
+                articles.forEach(article => {
+                    if (filter === 'all' || article.getAttribute('data-category') === filter) {
+                        article.style.display = 'flex';
+                        setTimeout(() => { article.style.opacity = '1'; article.style.transform = 'translateY(0)'; }, 50);
+                    } else {
+                        article.style.opacity = '0';
+                        article.style.transform = 'translateY(20px)';
+                        setTimeout(() => { article.style.display = 'none'; }, 100); 
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
